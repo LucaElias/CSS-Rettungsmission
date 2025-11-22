@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="100" height="100" rx="20" fill="url(#grad)"/>
+  
+  <!-- CSS Letters -->
+  <text x="50" y="65" font-family="Arial, sans-serif" font-size="40" font-weight="bold" text-anchor="middle" fill="white">CSS</text>
+  
+  <!-- Rescue Symbol (Lifebuoy) -->
+  <circle cx="80" cy="20" r="15" fill="none" stroke="#ef4444" stroke-width="4"/>
+  <circle cx="80" cy="20" r="8" fill="none" stroke="#ef4444" stroke-width="3"/>
+  <line x1="80" y1="5" x2="80" y2="12" stroke="#ef4444" stroke-width="3"/>
+  <line x1="80" y1="28" x2="80" y2="35" stroke="#ef4444" stroke-width="3"/>
+  <line x1="65" y1="20" x2="72" y2="20" stroke="#ef4444" stroke-width="3"/>
+  <line x1="88" y1="20" x2="95" y2="20" stroke="#ef4444" stroke-width="3"/>
+</svg>

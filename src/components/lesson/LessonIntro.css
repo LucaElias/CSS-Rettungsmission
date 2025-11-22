@@ -1,0 +1,249 @@
+.lesson-intro {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.intro-container {
+  max-width: 800px;
+  width: 100%;
+  background: white;
+  border-radius: 20px;
+  padding: 60px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Header */
+.intro-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.level-icon {
+  margin-bottom: 20px;
+  animation: bounce 1s ease-in-out;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.intro-header h1 {
+  font-size: 42px;
+  color: #2d3748;
+  margin: 20px 0 10px;
+  font-weight: 700;
+}
+
+.level-meta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #718096;
+  font-size: 16px;
+}
+
+.difficulty {
+  padding: 4px 12px;
+  background: #48bb78;
+  color: white;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.separator {
+  color: #cbd5e0;
+}
+
+/* Lernziele */
+.learning-goals-section {
+  margin: 40px 0;
+  padding: 30px;
+  background: #f7fafc;
+  border-radius: 12px;
+  border-left: 4px solid #4a90e2;
+}
+
+.learning-goals-section h2 {
+  font-size: 24px;
+  color: #2d3748;
+  margin-bottom: 20px;
+}
+
+.learning-goals {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Transparente Lernziele - initial versteckt */
+.learning-goals.hidden .goal-item {
+  color: transparent;
+  background: linear-gradient(90deg, #e2e8f0 25%, #cbd5e0 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+  border-radius: 4px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Reveal Animation */
+.learning-goals.revealed .goal-item {
+  animation: fadeInUp 0.5s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.goal-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.goal-bullet {
+  color: #4a90e2;
+  font-weight: bold;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.goal-text {
+  color: #4a5568;
+}
+
+.reveal-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.reveal-btn:hover {
+  background: #357abd;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.4);
+}
+
+/* Hook Section */
+.hook-section {
+  margin: 40px 0;
+  padding: 30px;
+  background: linear-gradient(135deg, #fef5e7 0%, #fdebd0 100%);
+  border-radius: 12px;
+  border: 2px solid #f39c12;
+}
+
+.hook-icon {
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.hook-section h2 {
+  font-size: 28px;
+  color: #2d3748;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.hook-content {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #4a5568;
+}
+
+.hook-paragraph {
+  margin-bottom: 16px;
+}
+
+.hook-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* Actions */
+.intro-actions {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.continue-btn {
+  padding: 16px 32px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.continue-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.continue-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.continue-btn:hover svg {
+  transform: translateX(4px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .intro-container {
+    padding: 40px 30px;
+  }
+
+  .intro-header h1 {
+    font-size: 32px;
+  }
+
+  .hook-section h2 {
+    font-size: 24px;
+  }
+
+  .goal-item {
+    font-size: 16px;
+  }
+}
